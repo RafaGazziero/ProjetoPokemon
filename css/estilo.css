@@ -1,0 +1,88 @@
+html, body
+{
+    height: 100%;
+    margin: 0;
+    font-family: sans-serif;
+    color: #1d0202;
+}
+
+.parallax1{
+    position: relative;
+    background-image: url("../img/pokemon1.png");
+    height: 100%;
+    opacity: 0.8;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.parallax2{
+    position: relative;
+    background-image: url("../img/pokemon2.jpg");
+    height: 100%;
+    opacity: 0.8;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.parallax3{
+    position: relative;
+    background-image: url("../img/pokemon3.webp");
+    height: 100%;
+    opacity: 0.8;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.parallax4{
+    position: relative;
+    background-image: url("../img/pokemon4.jpg");
+    height: 100%;
+    opacity: 0.8;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.caption{
+    position: absolute;
+    left: 0;
+    top: 50%;
+    text-align: center;
+    width: 100%;
+}
+
+.caption span.border{
+    background-color: yellow;
+    color: rgb(24, 1, 1);
+    padding: 20px;
+    font-size: 25px;
+    letter-spacing: 10px;
+}
+
+.box1{
+    background-color: pink;
+    text-align: justify;
+    padding: 20px 80px;
+}
+
+.box1 h3{
+    text-align: center;
+}
+
+.box2{
+    background-color: rgb(240, 240, 59);
+    color: rgb(28, 26, 26);
+    text-align: center;
+    padding: 20px 80px;
+}
+
+.box2 h3{
+    text-align: center;
+}
